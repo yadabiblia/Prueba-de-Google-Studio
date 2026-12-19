@@ -1,0 +1,6 @@
+{
+  "name": "Setlist",
+  "description": "Atril digital y gestión de repertorio para bandas con sincronización en vivo, transposición, capo, anotaciones y soporte offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
