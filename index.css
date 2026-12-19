@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stage-bg: #09090b;
+  --color-stage-card: #18181b;
+  --color-stage-cardBorder: #27272a;
+  --color-stage-intro: #22c55e;
+  --color-stage-introText: #ffffff;
+  --color-stage-verse: #3b82f6;
+  --color-stage-verseText: #ffffff;
+  --color-stage-pre: #f97316;
+  --color-stage-preText: #ffffff;
+  --color-stage-chorus: #eab308;
+  --color-stage-chorusText: #000000;
+  --color-stage-bridge: #6366f1;
+  --color-stage-bridgeText: #ffffff;
+  --color-stage-solo: #ec4899;
+  --color-stage-soloText: #ffffff;
+  --color-stage-outro: #64748b;
+  --color-stage-outroText: #ffffff;
+}
+
+:root {
+  color-scheme: dark;
+  --chord-color: #ffffff;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.chord-lyric-block {
+  white-space: pre-wrap;
+  line-height: 1.7rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+.section-card:target {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.3);
+}
+
+.section-active-live {
+  border-color: #38bdf8 !important;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.45), 0 10px 25px rgba(14, 165, 233, 0.15) !important;
+}
+
+.chords-bold .chord-item {
+  font-weight: 900 !important;
+}
+.chords-normal .chord-item {
+  font-weight: normal !important;
+}
+.lyrics-bold .lyric-item {
+  font-weight: bold !important;
+}
+.lyrics-normal .lyric-item {
+  font-weight: normal !important;
+}
+
+.chord-item {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+  color: var(--chord-color, #ffffff);
+}
+.lyric-item {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+  color: #e4e4e7;
+}
+.lyrics-only .chord-item {
+  display: none !important;
+}
+
+.size-sm .chord-lyric-block {
+  font-size: 0.875rem;
+}
+.size-base .chord-lyric-block {
+  font-size: 1rem;
+}
+.size-lg .chord-lyric-block {
+  font-size: 1.25rem;
+}
+.size-xl .chord-lyric-block {
+  font-size: 1.5rem;
+}
+.size-2xl .chord-lyric-block {
+  font-size: 1.875rem;
+}
+
+.btn-futuristic {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-futuristic:active {
+  transform: scale(0.92);
+}
+
+.user-text-input {
+  background: #0f172a;
+  border: 2px solid #818cf8;
+  border-radius: 8px;
+  padding: 6px 10px;
+  min-width: 160px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.85);
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  pointer-events: auto !important;
+}
+
+.editor-mono-block {
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+  line-height: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.chord-inline-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.chord-stack {
+  display: inline-flex;
+  flex-direction: column;
+  vertical-align: bottom;
+}
+
+.chord-inline {
+  color: #facc15;
+  font-weight: 900;
+  white-space: pre;
+  line-height: 1.2rem;
+}
+
+.lyric-inline {
+  color: #e4e4e7;
+  white-space: pre;
+  line-height: 1.35rem;
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  header,
+  button,
+  .no-print {
+    display: none !important;
+  }
+  #printPreviewModal {
+    position: static !important;
+    background: white !important;
+  }
+  .print-sheet {
+    background: white !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}
