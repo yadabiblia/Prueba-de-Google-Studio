@@ -10,8 +10,8 @@ import {
   SECTION_MENUS_CONFIG,
   songSectionsToRawText,
   tokenizeChordLine,
-} from '../lib/music';
-import { Song } from '../types/setlist';
+} from './music';
+import { Song } from './setlist';
 
 interface SongEditorModalProps {
   open: boolean;

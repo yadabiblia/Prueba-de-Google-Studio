@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowDown, ArrowUp, Search, X } from 'lucide-react';
-import { BandEvent, EventSource, Song } from '../types/setlist';
+import { BandEvent, EventSource, Song } from './setlist';
 
 interface EventModalProps {
   open: boolean;

@@ -18,21 +18,21 @@ import {
   setDoc,
   updateDoc,
 } from 'firebase/firestore';
-import { AuthView } from './components/AuthView';
-import { EventModal } from './components/EventModal';
-import { HomeView } from './components/HomeView';
-import { ReaderView } from './components/ReaderView';
-import { SongEditorModal } from './components/SongEditorModal';
-import { ConfirmDialog, ToastContainer } from './components/ToastConfirm';
-import { auth, db, googleProvider } from './lib/firebase';
-import { parseChordProInput } from './lib/music';
+import { AuthView } from './AuthView';
+import { EventModal } from './EventModal';
+import { HomeView } from './HomeView';
+import { ReaderView } from './ReaderView';
+import { SongEditorModal } from './SongEditorModal';
+import { ConfirmDialog, ToastContainer } from './ToastConfirm';
+import { auth, db, googleProvider } from './firebase';
+import { parseChordProInput } from './music';
 import {
   enqueueOfflineAction,
   getPendingQueue,
   loadOfflineSnapshot,
   OFFLINE_KEYS,
   saveOfflineSnapshot,
-} from './lib/offline';
+} from './offline';
 import {
   AppUser,
   BandData,
@@ -46,7 +46,7 @@ import {
   ReaderSettings,
   Song,
   ToastMessage,
-} from './types/setlist';
+} from './setlist';
 
 function resolveSectionId(
   song: Song | null,

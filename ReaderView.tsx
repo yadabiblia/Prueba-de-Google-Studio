@@ -24,7 +24,7 @@ import {
   Trash2,
 } from 'lucide-react';
 import { doc, getDoc, serverTimestamp, setDoc } from 'firebase/firestore';
-import { db } from '../lib/firebase';
+import { db } from './firebase';
 import {
   CHROMATIC_SCALE,
   getBadgeClasses,
@@ -32,13 +32,13 @@ import {
   getRootIndex,
   tokenizeChordLine,
   transposeChordLine,
-} from '../lib/music';
+} from './music';
 import {
   enqueueOfflineAction,
   loadOfflineSnapshot,
   OFFLINE_KEYS,
   saveOfflineSnapshot,
-} from '../lib/offline';
+} from './offline';
 import {
   AppUser,
   DrawTool,
@@ -47,7 +47,7 @@ import {
   ReaderSettings,
   Song,
   TextSizeClass,
-} from '../types/setlist';
+} from './setlist';
 
 const ANNOTATION_COLORS = [
   '#000000',

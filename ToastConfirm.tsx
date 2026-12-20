@@ -1,5 +1,5 @@
 import { CheckCircle2, AlertCircle, Info, X } from 'lucide-react';
-import { ConfirmState, ToastMessage } from '../types/setlist';
+import { ConfirmState, ToastMessage } from './setlist';
 
 interface ToastContainerProps {
   toasts: ToastMessage[];

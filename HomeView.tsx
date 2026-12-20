@@ -8,7 +8,7 @@ import {
   EventsScope,
   HomeTab,
   Song,
-} from '../types/setlist';
+} from './setlist';
 
 interface HomeViewProps {
   user: AppUser;

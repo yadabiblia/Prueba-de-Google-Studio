@@ -1,4 +1,4 @@
-import { SectionType, SongSection } from '../types/setlist';
+import { SectionType, SongSection } from './setlist';
 
 export const CHROMATIC_SCALE = [
   'C',

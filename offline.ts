@@ -1,4 +1,4 @@
-import { OfflineQueueItem } from '../types/setlist';
+import { OfflineQueueItem } from './setlist';
 
 export const OFFLINE_KEYS = {
   lastUid: 'setlist_last_uid',
